@@ -26,6 +26,7 @@ This generated a list of 73 compounds that were purchased and tested.
   
   
 > **Screening**
+
 The selected compounds were screened in a [phenotypic assay]() (DENV2 and DENV4) resulting in 10 compounds that were active at 1 µL, and 50 compounds that showed activity at 10 µL. The library was also screened in a DENV2 Rdrp [picogreen assay]().
 
 ## Additional tests and evaluation

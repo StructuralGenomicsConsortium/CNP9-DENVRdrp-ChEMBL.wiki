@@ -1,6 +1,6 @@
 Welcome to the CNP11-DENVRdrp-ChEMBL wiki!
 
-This repository outlines one of several projects related to our efforts to identify a small molecular compound that binds to the Dengue virus RNA-dependent RNA polymerase (Rdrp). This specific This repository describes our efforts at identifying a possible hit molecule from the the [ChEMBL database](https://www.ebi.ac.uk/chembl/). 
+This repository outlines one of several projects related to our efforts to identify a small molecular compound that binds to the Dengue virus RNA-dependent RNA polymerase (Rdrp). This specific repository describes our efforts at identifying a possible hit molecule from the the [ChEMBL database](https://www.ebi.ac.uk/chembl/). 
 
 To explore this wiki, please use the sidebar on the right.
 

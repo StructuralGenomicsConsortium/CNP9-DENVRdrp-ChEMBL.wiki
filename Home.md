@@ -4,10 +4,10 @@ This repository outlines one of several projects related to our efforts to ident
 
 Other repositories that are part of our DENV Rdrp campaign:
 
-[DENVRdrp LifeChem set](https://github.com/StructuralGenomicsConsortium/CNP11-DENVRdrp-LifeChem)
-[DENVRdrp Flaviset](https://github.com/StructuralGenomicsConsortium/CNP11-DENVRdrp-Flaviset).  
-[DENVRdrp Covalent set]().  
-[DENVRdrp Green site exploration]().  
+[DENVRdrp LifeChem set](https://github.com/StructuralGenomicsConsortium/CNP11-DENVRdrp-LifeChem)  
+[DENVRdrp Flaviset](https://github.com/StructuralGenomicsConsortium/CNP11-DENVRdrp-Flaviset) 
+[DENVRdrp Covalent set]() 
+[DENVRdrp Green site exploration]()  
 
 
 To explore this wiki, please use the sidebar on the right.

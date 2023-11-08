@@ -10,8 +10,8 @@ To explore this wiki, please use the sidebar on the right.
 
 Repositories that are part of our DENV Rdrp campaign:
 
-[DENVRdrp LifeChem set](https://github.com/StructuralGenomicsConsortium/CNP11-DENVRdrp-LifeChem)  
-[DENVRdrp ChEMBL data mining](https://github.com/StructuralGenomicsConsortium/CNP11-DENVRdrp-ChEMBL)  
+[DENVRdrp ChEMBL data mining](https://github.com/StructuralGenomicsConsortium/CNP9-DENVRdrp-ChEMBL)  
+[DENVRdrp LifeChem set](https://github.com/StructuralGenomicsConsortium/CNP11-DENVRdrp-LifeChem)   
 [DENVRdrp Covalent set]()  
 [DENVRdrp Green site exploration]()  
 

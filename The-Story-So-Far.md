@@ -27,9 +27,15 @@ This generated a list of 73 compounds that were purchased and tested.
   
 > **Screening**
 
-The selected compounds were screened in a [phenotypic assay]() (DENV2 and DENV4) resulting in 10 compounds that were active at 1 µL, and 50 compounds that showed activity at 10 µL. The library was also screened in a DENV2 Rdrp [picogreen assay]().
+The selected compounds were screened in DENV2 and DENV4 [phenotypic assays] resulting in 10 compounds that displayed activity at 1 µL, and 50 compounds that showed activity at 10 µL. Further the library of 73 compounds was screened in a DENV2 Rdrp [picogreen assay] to determine %-inhibition. The 30 most promising compounds from these screens (high activity and high inhibition) were selected and the IC<sub>50</sub> was determined in the DENV Rdrp picogreen assay. This yielded 12 compounds with promising IC<sub>50</sub>:
 
-## Additional tests and evaluation
+
+
+
+## Results and evaluation
+
+> **Additional tests and filters**
+
 
 
 

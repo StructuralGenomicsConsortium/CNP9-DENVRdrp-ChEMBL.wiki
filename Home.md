@@ -12,6 +12,6 @@ Repositories that are part of our DENV Rdrp campaign:
 
 [DENVRdrp ChEMBL data mining](https://github.com/StructuralGenomicsConsortium/CNP9-DENVRdrp-ChEMBL)  
 [DENVRdrp LifeChem diversity set](https://github.com/StructuralGenomicsConsortium/CNP11-DENVRdrp-LifeChem)   
-[DENVRdrp Enamine covalent set]()  
-[DENVRdrp Green site exploration - virtual screening]()  
+[DENVRdrp Enamine covalent set](https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent)  
+[DENVRdrp Green site exploration - virtual screening](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen)  
 

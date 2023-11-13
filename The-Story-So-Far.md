@@ -38,9 +38,15 @@ The selected compounds were screened in DENV2 and DENV4 [phenotypic assays] resu
 
 These 12 compounds showed the most promising DENV Rdrp IC<sub>50</sub> and were evaluated further:
 <p align="left">
-  <img width="840" height="560" src="https://github.com/StructuralGenomicsConsortium/CNP9-DENVRdrp-ChEMBL/assets/135242493/f9142ffc-6038-4ee7-98b2-af4c59745a8d">
+  <img width="840" height="560" src="https://github.com/StructuralGenomicsConsortium/CNP9-DENVRdrp-ChEMBL/assets/135242493/a5203b4d-f422-4bbe-a899-9871cd294513">
 </p>
 
+
+The table below summarizes the data collected in the initial assays. Notable are RA-1904, RA-1936, and RA-1941 that fail to stop viral replication in the phenotypic whole cell assay (nLuc) but exhibit good inhibition of DENV2 Rdrp in the picogreen assay.
+
+<p align="left">
+<img width="630" height="280" src="https://github.com/StructuralGenomicsConsortium/CNP9-DENVRdrp-ChEMBL/assets/135242493/8ec19799-7d3f-49b0-bf50-b73f9524656b">
+</p>
 
 
 ### Additional tests and filters

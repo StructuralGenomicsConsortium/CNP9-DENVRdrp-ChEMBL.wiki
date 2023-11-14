@@ -73,5 +73,5 @@ The data from the additional assays are outlined below:
     - Data indicate only one of these show signs of matrix binding in the picogreen assay.
     - Binding data in picogreen pending.
 
-* RA-1936 and RA-1941 have been submitted for antiviral testing on the Huh7 cell assay.
+* RA-1936 and RA-1941 have been submitted for antiviral testing on a whole cell assay.
 

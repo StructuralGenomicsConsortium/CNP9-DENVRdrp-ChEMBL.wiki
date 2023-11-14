@@ -2,7 +2,7 @@
 
 This project has reached **step 4** in the [AViDD hit confirmation cascade](https://openlabnotebooks.org/avidd-filters-compound-filtering-sop-for-hit-to-lead/). 
 
-In the [ongoing work section](https://github.com/StructuralGenomicsConsortium/CNP9-DENVRdrp-ChEMBL/wiki/The-Story-So-Far#ongoing-work) results pending are lsited.
+In the [ongoing work section](https://github.com/StructuralGenomicsConsortium/CNP9-DENVRdrp-ChEMBL/wiki/The-Story-So-Far#ongoing-work) results pending are listed.
 
 
 ***
@@ -69,4 +69,9 @@ The data from the additional assays are outlined below:
 ### Ongoing work
 
 
+* Expansion around RA-1914 (10 analogues) and RA-1926 (5 analogues) along with 5 additional compounds from the SMACC library.
+    - Data indicate only one of these show signs of matrix binding in the picogreen assay.
+    - Binding data in picogreen pending.
+
+* RA-1936 and RA-1941 have been submitted for antiviral testing on the Huh7 cell assay.
 

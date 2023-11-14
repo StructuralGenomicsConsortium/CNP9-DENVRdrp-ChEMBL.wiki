@@ -2,6 +2,8 @@
 
 This project has reached **step 4** in the [AViDD hit confirmation cascade](https://openlabnotebooks.org/avidd-filters-compound-filtering-sop-for-hit-to-lead/). 
 
+In the [ongoing work section](https://github.com/StructuralGenomicsConsortium/CNP9-DENVRdrp-ChEMBL/wiki/The-Story-So-Far/_edit#ongoing-work) results pending are lsited.
+
 
 ***
 
@@ -51,6 +53,20 @@ The table below summarizes the data collected in the initial assays. Notable com
 
 ### Additional tests and filters
 
+Kinetic solubility measurements identified five compounds with poor solubility as determined by the AViDD hit confirmation cascade (good kinetic solubility = 10×IC<sub>50</sub>): RA-1904, RA-1933, RA-1941, RA-1952, and RA-1954. Aggregation studies using [dynamic light scattering techniques] showed one compound with high % aggregation at 50 µM (RA-1933).
+
+An orthogonal antiviral assay (using [Huh7] cells) was utilized to again determine the whole cell effect of the compounds. RA-1895, RA-1904, and RA1952 showed a very unfavorable IC<sub>50</sub>; RA-1936 and RA-1941 have not been evaluated in the assay.
+
+Further studies on the Huh7 cells showed all the tested compounds displayed poor CC<sub>50</sub> values, indicating possible toxicity issues. A gelbased assay (using similar conditions as described [here](https://doi.org/10.3390/v11040326) showed that with the exception of RA-1895, RA-1904, and RA-1914, all compounds were able to block DENV Rdrp function. Unfortunately, they also showed effect on human mitochondrial RNA production, further adding to the picture that these compounds may not be suitable to explore due to toxicity. 
+
+The data from the additional assays are outlined below:
+
+<p align="left">
+<img width="900" height="270" src="https://github.com/StructuralGenomicsConsortium/CNP9-DENVRdrp-ChEMBL/assets/135242493/47428f7b-4c7d-42e4-a400-6561ccb50b4b">
+</p>
+
+
+### Ongoing work
 
 
 

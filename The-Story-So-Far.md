@@ -7,7 +7,7 @@ This project has reached **step 4** in the [AViDD hit confirmation cascade](http
 
 ## Library selection and initial screening efforts
 
-![image](https://github.com/StructuralGenomicsConsortium/CNP9-DENVRdrp-ChEMBL/assets/135242493/cf01bd25-0e5c-4b35-b652-44a89562de40)
+![image](https://github.com/StructuralGenomicsConsortium/CNP9-DENVRdrp-ChEMBL/assets/135242493/38c026aa-ca74-45e0-9106-ba1c97e9a6df)
 
 ### SMACC Library
 
@@ -42,10 +42,10 @@ These 12 compounds showed the most promising DENV Rdrp IC<sub>50</sub> and were 
 </p>
 
 
-The table below summarizes the data collected in the initial assays. Notable are RA-1904, RA-1936, and RA-1941 that fail to stop viral replication in the phenotypic whole cell assay (nLuc) but exhibit good inhibition of DENV2 Rdrp in the picogreen assay.
+The table below summarizes the data collected in the initial assays. Notable compounds are RA-1904, RA-1936, and RA-1941 that fail to stop viral replication in the phenotypic whole cell assay (nLuc) but exhibit good inhibition of DENV2 Rdrp in the picogreen assay.
 
 <p align="left">
-<img width="630" height="280" src="https://github.com/StructuralGenomicsConsortium/CNP9-DENVRdrp-ChEMBL/assets/135242493/8ec19799-7d3f-49b0-bf50-b73f9524656b">
+<img width="630" height="280" src="https://github.com/StructuralGenomicsConsortium/CNP9-DENVRdrp-ChEMBL/assets/135242493/317d424d-f2a3-4f41-ad06-28e8e96de506">
 </p>
 
 

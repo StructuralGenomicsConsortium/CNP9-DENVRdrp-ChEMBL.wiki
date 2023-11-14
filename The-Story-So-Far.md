@@ -2,7 +2,7 @@
 
 This project has reached **step 4** in the [AViDD hit confirmation cascade](https://openlabnotebooks.org/avidd-filters-compound-filtering-sop-for-hit-to-lead/). 
 
-In the [ongoing work section](https://github.com/StructuralGenomicsConsortium/CNP9-DENVRdrp-ChEMBL/wiki/The-Story-So-Far/_edit#ongoing-work) results pending are lsited.
+In the [ongoing work section](https://github.com/StructuralGenomicsConsortium/CNP9-DENVRdrp-ChEMBL/wiki/The-Story-So-Far#ongoing-work) results pending are lsited.
 
 
 ***

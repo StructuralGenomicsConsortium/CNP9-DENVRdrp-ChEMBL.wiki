@@ -63,10 +63,16 @@ The data from the additional assays are outlined below:
 
 <p align="left">
 <img width="900" height="270" src="https://github.com/StructuralGenomicsConsortium/CNP9-DENVRdrp-ChEMBL/assets/135242493/47428f7b-4c7d-42e4-a400-6561ccb50b4b">
-</p>
+</p>   
+
+
+### Additional tests and filters
+
+Expansion around RA-1914 (10 analogues) and RA-1926 (5 analogues) along with 5 additional compounds from the SMACC library.
 
 
 ### Ongoing work
+
 
 
 * Expansion around RA-1914 (10 analogues) and RA-1926 (5 analogues) along with 5 additional compounds from the SMACC library.

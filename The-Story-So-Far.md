@@ -78,6 +78,19 @@ This left four compounds that were submitted to the [STOPLIGHT](https://stopligh
 
 
 
+## Phenotypic screen analysis
+
+The compounds submitted in the phenotypic assay for analysis were filtered through the [STOPLIGHT](https://stoplight.mml.unc.edu/) calculator and checked in an online [PAINs remover program](https://www.cbligand.org/PAINS/login.php):  
+
+* PAINs remover results: of the 74 submitted compounds, 48 passed the filter and 26 were identified as likely false positives.
+
+* STOPLIGHT showed 68 compounds as yellow (may be unwise to progress) and only six compounds as green (likely no issues). 
+
+From these results all likely false positives were removed from the data.
+
+
+Compounds that showed no activity in the phenotypic assay were also removed, leaving 27 compounds for further analysis.  
+
 
 
 ### Ongoing work

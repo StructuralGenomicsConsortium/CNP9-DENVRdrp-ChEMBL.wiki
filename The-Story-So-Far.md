@@ -70,7 +70,14 @@ The data from the additional assays are outlined below:
 
 An expansion was done focusing on compounds around RA-1914 (10 analogues) and RA-1926 (5 analogues) along with 5 additional compounds from the SMACC library (three from the original screen above: RA-1925, RA-1926, RA-1947). Of these, 12 compounds showed an IC<sub>50</sub> of >100 µM. Of the remaining 8 compounds one displayed assay interference, and the three from the previous tests had been excluded due to poor toxicity profiles. 
 
-This left four compounds that were submitted to the [STOPLIGHT](https://stoplight.mml.unc.edu/) calculator and checked in an online [PAINs remover program](https://www.cbligand.org/PAINS/login.php). The results are summarized below, but these are likely all false positives due to their reactive nature.  
+This left four compounds that were submitted to the [STOPLIGHT](https://stoplight.mml.unc.edu/) calculator and checked in an online [PAINs remover program](https://www.cbligand.org/PAINS/login.php); these filters showed the remaining four compounds are likely false positives due to their reactive nature. The results are summarized below.  
+
+<p align="left">
+<img width="480" height="300" src="https://github.com/StructuralGenomicsConsortium/CNP9-DENVRdrp-ChEMBL/assets/135242493/3f68020d-e153-4097-bd71-60aa47834b55">
+</p>   
+
+
+
 
 
 ### Ongoing work

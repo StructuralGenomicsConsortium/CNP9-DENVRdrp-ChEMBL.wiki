@@ -68,16 +68,14 @@ The data from the additional assays are outlined below:
 
 ### Additional tests and filters
 
-Expansion around RA-1914 (10 analogues) and RA-1926 (5 analogues) along with 5 additional compounds from the SMACC library.
+An expansion was done focusing on compounds around RA-1914 (10 analogues) and RA-1926 (5 analogues) along with 5 additional compounds from the SMACC library (three from the original screen above: RA-1925, RA-1926, RA-1947). Of these, 12 compounds showed an IC<sub>50</sub> of >100 µM. Of the remaining 8 compounds one displayed assay interference, and the three from the previous tests had been excluded due to poor toxicity profiles. 
+
+This left four compounds that were submitted to the [STOPLIGHT](https://stoplight.mml.unc.edu/) calculator and checked in an online [PAINs remover program](https://www.cbligand.org/PAINS/login.php). The results are summarized below, but these are likely all false positives due to their reactive nature.  
 
 
 ### Ongoing work
 
+* RA-1936 and RA-1941 have been submitted for antiviral testing on a whole cell assay.  
 
-
-* Expansion around RA-1914 (10 analogues) and RA-1926 (5 analogues) along with 5 additional compounds from the SMACC library.
-    - Data indicate only one of these show signs of matrix binding in the picogreen assay.
-    - Binding data in picogreen pending.
-
-* RA-1936 and RA-1941 have been submitted for antiviral testing on a whole cell assay.
+* Return to the phenotypic data - analysis is ongoing to see if any of the hits from the phenotypic screen can be take forward but looking at a different target than Rdrp.
 

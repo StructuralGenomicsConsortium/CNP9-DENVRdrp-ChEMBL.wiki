@@ -73,7 +73,7 @@ An expansion was done focusing on compounds around RA-1914 (10 analogues) and RA
 This left four compounds that were submitted to the [STOPLIGHT](https://stoplight.mml.unc.edu/) calculator and checked in an online [PAINs remover program](https://www.cbligand.org/PAINS/login.php); these filters showed the remaining four compounds are likely false positives due to their reactive nature. The results are summarized below.
 
 <p align="left">
-  <img width="720" height="160" src="https://github.com/StructuralGenomicsConsortium/CNP9-DENVRdrp-ChEMBL/assets/135242493/83fb9f69-bc30-4f52-a570-7b4fb558d714">
+  <img width="700" height="180" src="https://github.com/StructuralGenomicsConsortium/CNP9-DENVRdrp-ChEMBL/assets/135242493/93e432ca-3eea-4ab0-913a-301e029a88d6">
 </p>
 
 
@@ -89,13 +89,13 @@ This left four compounds that were submitted to the [STOPLIGHT](https://stopligh
 The compounds submitted in the phenotypic assay for analysis were filtered through the [STOPLIGHT](https://stoplight.mml.unc.edu/) calculator and checked in an online [PAINs remover program](https://www.cbligand.org/PAINS/login.php):  
 
 * PAINs remover results: of the 74 submitted compounds, 48 passed the filter and 26 were identified as likely false positives.
-
 * STOPLIGHT showed 68 compounds as yellow (may be unwise to progress) and only six compounds as green (likely no issues). 
 
-From these results all likely false positives were removed from the data.
+From these results all likely false positives were removed from the data, along with 1 duplicate (RA-1905 same as RA-1931).
+
+Compounds which showed poor or no effect in the phenotypic [NanoGlo luciferase assay] of DENV2 and DENV4 were removed; 25 compounds showed good inhibition at 10 µM and 11 compounds at 1 µM.
 
 
-Compounds that showed no activity in the phenotypic assay were also removed, leaving 27 compounds for further analysis.  
 
 
 

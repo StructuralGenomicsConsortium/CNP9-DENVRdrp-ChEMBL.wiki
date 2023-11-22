@@ -91,9 +91,10 @@ The 74 compounds submitted in the phenotypic assay for analysis were filtered th
 * In the PAINs remover, 48 compounds passed the filter and 26 were identified as likely false positives.
 * STOPLIGHT showed 68 compounds as yellow (may be unwise to progress) and only six compounds as green (likely no issues). 
 
-From these results all likely false positives were removed from the data.
+From these results all likely false positives were removed from the data. Three reference compounds had been included in the screen - [EIDD-2749](https://doi.org/10.1126/science.abj5508) (RA-1350) an Rdrp inhibitor with some reported activity on DENV, [NITD-688](https://doi.org/10.1126/scitranslmed.abb2181) (RA-1551) a DENV pan-serotype inhibitor, and [sinefugin](https://pubchem.ncbi.nlm.nih.gov/compound/Sinefungin) (RA-1794) which showed no activity in the pehnotypic assay.
 
-Compounds which showed poor or no effect in the phenotypic [NanoGlo luciferase assay] of DENV2 and DENV4 were removed, this left 24 compounds showed good activity at 10 µM and 11 compounds with activity at 1 µM (n.b. low value = good activity; high value = low activity)
+Compounds which showed poor or no effect in the phenotypic [NanoGlo luciferase assay] of DENV2 and DENV4 were removed, this left 24 compounds showed good activity at 10 µM and 11 compounds with activity at 1 µM (n.b. low value = good activity; high value = low activity). Three reference compounds were added to the original screen:
+
 
 
 <p align="left">
@@ -103,9 +104,8 @@ Compounds which showed poor or no effect in the phenotypic [NanoGlo luciferase a
 From this data two clusters of compounds were identified as possible starting points for further development:
 
 <p align="left">
-<img width="880" height="480" src="https://github.com/StructuralGenomicsConsortium/CNP9-DENVRdrp-ChEMBL/assets/135242493/f7b79116-62be-444d-8754-13a95bb66acf">
+<img width="880" height="480" src="https://github.com/StructuralGenomicsConsortium/CNP9-DENVRdrp-ChEMBL/assets/135242493/dd4e551c-296b-414d-bc29-3a9b9b7ac0e1">
 </p>   
-
 
 
 

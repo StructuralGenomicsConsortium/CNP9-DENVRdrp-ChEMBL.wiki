@@ -91,10 +91,20 @@ The 74 compounds submitted in the phenotypic assay for analysis were filtered th
 * In the PAINs remover, 48 compounds passed the filter and 26 were identified as likely false positives.
 * STOPLIGHT showed 68 compounds as yellow (may be unwise to progress) and only six compounds as green (likely no issues). 
 
-From these results all likely false positives were removed from the data, along with 1 duplicate (RA-1905 same as RA-1931).
+From these results all likely false positives were removed from the data.
 
-Compounds which showed poor or no effect in the phenotypic [NanoGlo luciferase assay] of DENV2 and DENV4 were removed; 25 compounds showed good inhibition at 10 µM and 11 compounds at 1 µM.
+Compounds which showed poor or no effect in the phenotypic [NanoGlo luciferase assay] of DENV2 and DENV4 were removed, this left 24 compounds showed good activity at 10 µM and 11 compounds with activity at 1 µM (n.b. low value = good activity; high value = low activity)
 
+
+<p align="left">
+<img width="450" height="480" src="https://github.com/StructuralGenomicsConsortium/CNP9-DENVRdrp-ChEMBL/assets/135242493/e16fbe71-766a-4a4c-ad6f-aa78cda2e1b1">
+</p>   
+
+From this data two clusters of compounds were identified as possible starting points for further development:
+
+<p align="left">
+<img width="880" height="480" src="https://github.com/StructuralGenomicsConsortium/CNP9-DENVRdrp-ChEMBL/assets/135242493/f7b79116-62be-444d-8754-13a95bb66acf">
+</p>   
 
 
 
@@ -103,5 +113,5 @@ Compounds which showed poor or no effect in the phenotypic [NanoGlo luciferase a
 
 * RA-1936 and RA-1941 have been submitted for antiviral testing on a whole cell assay.  
 
-* Return to the phenotypic data - analysis is ongoing to see if any of the hits from the phenotypic screen can be take forward but looking at a different target than Rdrp.
+* Return to the phenotypic development as [outlined above](https://github.com/StructuralGenomicsConsortium/CNP9-DENVRdrp-ChEMBL/wiki/The-Story-So-Far#phenotypic-screen-analysis)
 

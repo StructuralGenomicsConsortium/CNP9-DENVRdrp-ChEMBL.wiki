@@ -91,9 +91,9 @@ The 74 compounds submitted in the phenotypic assay for analysis were filtered th
 * In the PAINs remover, 48 compounds passed the filter and 26 were identified as likely false positives.
 * STOPLIGHT showed 68 compounds as yellow (may be unwise to progress) and only six compounds as green (likely no issues). 
 
-From these results all likely false positives were removed from the data. Three reference compounds had been included in the screen - [EIDD-2749](https://doi.org/10.1126/science.abj5508) (RA-1350) an Rdrp inhibitor with some reported activity on DENV, [NITD-688](https://doi.org/10.1126/scitranslmed.abb2181) (RA-1551) a DENV pan-serotype inhibitor, and [sinefugin](https://pubchem.ncbi.nlm.nih.gov/compound/Sinefungin) (RA-1794) which showed no activity in the pehnotypic assay.
+From these results all likely false positives were removed from the data. Three reference compounds had been included in the screen - [EIDD-2749](https://doi.org/10.1126/science.abj5508) (RA-1350) an Rdrp inhibitor with some reported activity on DENV, [NITD-688](https://doi.org/10.1126/scitranslmed.abb2181) (RA-1551) a DENV pan-serotype inhibitor, and [sinefugin](https://pubchem.ncbi.nlm.nih.gov/compound/Sinefungin) (RA-1794) which showed no activity in the phenotypic assay.
 
-Compounds which showed poor or no effect in the phenotypic [NanoGlo luciferase assay] of DENV2 and DENV4 were removed, this left 24 compounds showed good activity at 10 µM and 11 compounds with activity at 1 µM (n.b. low value = good activity; high value = low activity). Three reference compounds were added to the original screen:
+Compounds which showed poor or no effect in the phenotypic [NanoGlo luciferase assay] of DENV2 and DENV4 were removed, this left 24 compounds showed good activity at 10 µM and 11 compounds with activity at 1 µM (n.b. low value = good activity; high value = low activity):
 
 
 
@@ -101,11 +101,13 @@ Compounds which showed poor or no effect in the phenotypic [NanoGlo luciferase a
 <img width="450" height="480" src="https://github.com/StructuralGenomicsConsortium/CNP9-DENVRdrp-ChEMBL/assets/135242493/e16fbe71-766a-4a4c-ad6f-aa78cda2e1b1">
 </p>   
 
-From this data two clusters of compounds were identified as possible starting points for further development:
+The top 11 compounds were investigated for further development:
 
 <p align="left">
-<img width="880" height="480" src="https://github.com/StructuralGenomicsConsortium/CNP9-DENVRdrp-ChEMBL/assets/135242493/dd4e551c-296b-414d-bc29-3a9b9b7ac0e1">
+<img width="960" height="400" src="https://github.com/StructuralGenomicsConsortium/CNP9-DENVRdrp-ChEMBL/assets/135242493/dd025427-8673-4b9c-8662-0dce4e15c22b">
 </p>   
+
+
 
 
 

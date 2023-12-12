@@ -9,7 +9,8 @@ In the [ongoing work section](https://github.com/StructuralGenomicsConsortium/CN
 
 ## Library selection and initial screening efforts
 
-![image](https://github.com/StructuralGenomicsConsortium/CNP9-DENVRdrp-ChEMBL/assets/135242493/38c026aa-ca74-45e0-9106-ba1c97e9a6df)
+![image](https://github.com/StructuralGenomicsConsortium/CNP9-DENVRdrp-ChEMBL/assets/135242493/13fc9428-2ba0-4e22-ab0d-c723707e5572)
+
 
 ### SMACC Library
 

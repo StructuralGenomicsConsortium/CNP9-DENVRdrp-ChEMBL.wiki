@@ -52,7 +52,7 @@ The table below summarizes the data collected in the initial assays. Notable com
 </p>
 
 
-### Additional tests and filters
+### Additional tests
 
 Kinetic solubility measurements identified five compounds with poor solubility as determined by the AViDD hit confirmation cascade (good kinetic solubility = 10×IC<sub>50</sub>): RA-1904, RA-1933, RA-1941, RA-1952, and RA-1954. Aggregation studies using [dynamic light scattering techniques] showed one compound with high % aggregation at 50 µM (RA-1933).
 
@@ -67,7 +67,7 @@ The data from the additional assays are outlined below:
 </p>   
 
 
-### Additional tests and filters
+### Expansion 1 and filters
 
 An expansion was done focusing on compounds around RA-1914 (10 analogues) and RA-1926 (5 analogues) along with 5 additional compounds from the SMACC library (three from the original screen above: RA-1925, RA-1926, RA-1947). Of these, 12 compounds showed an IC<sub>50</sub> of >100 µM. Of the remaining 8 compounds one displayed assay interference, and the three from the previous tests had been excluded due to poor toxicity profiles. 
 

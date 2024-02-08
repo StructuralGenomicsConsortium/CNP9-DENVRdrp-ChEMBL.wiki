@@ -9,10 +9,7 @@ In the [ongoing work section](https://github.com/StructuralGenomicsConsortium/CN
 
 ## Library selection and initial screening efforts
 
-![image](https://github.com/StructuralGenomicsConsortium/CNP9-DENVRdrp-ChEMBL/assets/135242493/13fc9428-2ba0-4e22-ab0d-c723707e5572)
-
-
-### SMACC Library
+### Starting Point - the SMACC Library
 
 For this series we used the [Small Molecule Antiviral Compound Collection](https://smacc.mml.unc.edu/) (SMACC) library which is mined from the [ChEMBL database](https://www.ebi.ac.uk/chembl/). The SMACC library is a focused library that contains about 32,500 entries from the 2.4 million ChEMBL database, and the compounds have been specifically selected because they interact with viral targets. The SMACC library, and the conditions used to establish it, is described in a recent [publication](https://doi.org/10.1016/j.antiviral.2023.105620) by Martin et al.
 
@@ -28,7 +25,7 @@ From the SMACC library, compounds active against Flaviviruses were selected, gen
 
 This generated a list of 73 compounds that were purchased and tested.  
 
-
+![image](https://github.com/StructuralGenomicsConsortium/CNP9-DENVRdrp-ChEMBL/assets/135242493/13fc9428-2ba0-4e22-ab0d-c723707e5572)
   
 ### Phenotypic screening
 

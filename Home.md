@@ -7,12 +7,8 @@ To explore this wiki, please use the sidebar on the right.
 
 ***
 
+## Project closed
 
-Repositories that are part of our DENV Rdrp campaign:
 
-[DENVRdrp ChEMBL data mining](https://github.com/StructuralGenomicsConsortium/CNP9-DENVRdrp-ChEMBL)  
-[DENVRdrp LifeChem diversity set](https://github.com/StructuralGenomicsConsortium/CNP11-DENVRdrp-LifeChem)   
-[DENVRdrp Enamine covalent set](https://github.com/StructuralGenomicsConsortium/CNP17-DENVRdrp-EnamineCovalent)  
-[DENVRdrp Green site exploration - virtual screening](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen)  
-[DENVRdrp identifying a suitable reference compound](https://github.com/StructuralGenomicsConsortium/CNP26_DENVRdrp_ReferenceCmpds)
+This project has been closed as there were no suitable avenues for further exploration identified. All tested compounds were either not active, false positives, or showed signs of having a cytotoxic profile.
 

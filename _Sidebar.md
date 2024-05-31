@@ -6,9 +6,7 @@
 
 [[The Story So Far]]
 
-[[Tools and assays]]
-
-[[DENV Rdrp]]
+[[Other repositories]]
 
 
 ### Structure-Activity Relationships

@@ -1,9 +1,3 @@
-#### Current status
-
-This project has reached **step 4** in the [AViDD hit confirmation cascade](https://openlabnotebooks.org/avidd-filters-compound-filtering-sop-for-hit-to-lead/). 
-
-In the [ongoing work section](https://github.com/StructuralGenomicsConsortium/CNP9-DENVRdrp-ChEMBL/wiki/The-Story-So-Far#ongoing-work) results pending are listed.
-
 
 ***
 
@@ -29,7 +23,7 @@ This generated a list of 73 compounds that were purchased and tested.
   
 ### Phenotypic screening
 
-The selected compounds were screened in DENV2 and DENV4 [phenotypic assays] resulting in 10 compounds that displayed activity at 1 µL, and 50 compounds that showed activity at 10 µL. Further the library of 73 compounds was screened in a DENV2 Rdrp [picogreen assay] to determine %-inhibition. The 30 most promising compounds from these screens were selected and the IC<sub>50</sub> was determined in the DENV Rdrp picogreen assay. 
+The selected compounds were screened in DENV2 and DENV4 phenotypic assays resulting in 10 compounds that displayed activity at 1 µL, and 50 compounds that showed activity at 10 µL. Further the library of 73 compounds was screened in a DENV2 Rdrp picogreen assay to determine %-inhibition. The 30 most promising compounds from these screens were selected and the IC<sub>50</sub> was determined in the DENV Rdrp picogreen assay. 
 
 
 
@@ -91,7 +85,7 @@ The 74 compounds submitted in the phenotypic assay for analysis were filtered th
 
 From these results all likely false positives were removed from the data. Three reference compounds had been included in the screen - [EIDD-2749](https://doi.org/10.1126/science.abj5508) (RA-1350) an Rdrp inhibitor with some reported activity on DENV, [NITD-688](https://doi.org/10.1126/scitranslmed.abb2181) (RA-1551) a DENV pan-serotype inhibitor, and [sinefugin](https://pubchem.ncbi.nlm.nih.gov/compound/Sinefungin) (RA-1794) which showed no activity in the phenotypic assay.
 
-Compounds which showed poor or no effect in the phenotypic [NanoGlo luciferase assay] of DENV2 and DENV4 were removed, this left 24 compounds showed good activity at 10 µM and 11 compounds with activity at 1 µM (n.b. low value = good activity; high value = low activity):
+Compounds which showed poor or no effect in the phenotypic (NanoGlo luciferase assay) of DENV2 and DENV4 were removed, this left 24 compounds showed good activity at 10 µM and 11 compounds with activity at 1 µM (n.b. low value = good activity; high value = low activity):
 
 
 
@@ -109,9 +103,4 @@ The top 11 compounds were investigated for further development:
 
 
 
-### Ongoing work
-
-* RA-1936 and RA-1941 have been submitted for antiviral testing on a whole cell assay.  
-
-* Return to the phenotypic development as [outlined above](https://github.com/StructuralGenomicsConsortium/CNP9-DENVRdrp-ChEMBL/wiki/The-Story-So-Far#phenotypic-screen-analysis)
 
